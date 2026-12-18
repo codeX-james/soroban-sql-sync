@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update serde and the GitHub Actions dependency group (#82, #84).
+
+### Fixed
+
+- Docs that no longer matched the code: the CONTRIBUTING commit format and the `RUST_LOG` note in `.env.example` (#83).
+- Link the split sub-issues from ROADMAP and ARCHITECTURE (#80).
+
 ## [0.1.0] - 2026-12-15
 
 First release: the indexer reads contract events from a Soroban RPC, decodes them and stores them in PostgreSQL, and serves them through a REST API.
